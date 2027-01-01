@@ -12,7 +12,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata = {
-  title:"BiltyBook",,
+  title:"BiltyBook",
   description: "Trip and payment records from bilty photos",
 };
 
