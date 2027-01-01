@@ -1,6 +1,7 @@
 import Navbar from "@/components/Navbar";
 import Hero from "@/components/Hero";
 import Card from "@/components/Card";
+import Footer from "@/components/Footer";
 
 const cards = [
   { title: "Pending amount", description: "Rs 62,500", image: "/file.svg" },
@@ -28,6 +29,7 @@ export default function Home() {
           />
         ))}
       </section>
+      <Footer />
     </div>
   );
 }
