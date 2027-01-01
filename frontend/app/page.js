@@ -1,5 +1,12 @@
 import Navbar from "@/components/Navbar";
 import Hero from "@/components/Hero";
+import Card from "@/components/Card";
+
+const cards = [
+  { title: "Pending amount", description: "Rs 62,500", image: "/file.svg" },
+  { title: "Total trips", description: "3", image: "/globe.svg" },
+  { title: "Payments pending", description: "2", image: "/window.svg" },
+];
 
 export default function Home() {
   return (
@@ -11,6 +18,16 @@ export default function Home() {
         ctaText="Upload Bilty"
         ctaHref="/dashboard"
       />
+      <section className="mx-auto grid max-w-6xl gap-6 px-4 pb-16 md:grid-cols-3">
+        {cards.map((card) => (
+          <Card
+            key={card.title}
+            {...card}
+            actionText="View"
+            actionHref="/dashboard"
+          />
+        ))}
+      </section>
     </div>
   );
 }
